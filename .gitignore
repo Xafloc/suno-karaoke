@@ -1,0 +1,9 @@
+output/
+__pycache__/
+*.pyc
+.venv/
+*.mp3
+*.m4a
+*.wav
+*.flac
+*.mp4
