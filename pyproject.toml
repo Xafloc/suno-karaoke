@@ -1,7 +1,7 @@
 [project]
 name = "karaoke"
 version = "0.1.0"
-description = "Add your description here"
+description = "Turn a Suno song into sing-along and karaoke videos with word-timed lyrics"
 requires-python = ">=3.12"
 dependencies = [
     "demucs>=4.1.0",
