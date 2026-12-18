@@ -1,5 +1,5 @@
 [project]
-name = "karaoke"
+name = "suno-karaoke"
 version = "0.1.0"
 description = "Turn a Suno song into sing-along and karaoke videos with word-timed lyrics"
 requires-python = ">=3.12"

@@ -1,4 +1,4 @@
-# karaoke
+# suno-karaoke
 
 Turn a Suno song into two sing-along videos: one with the lead vocal, and one karaoke version on
 the song's "No Vocals" track. The videos have word-timed lyrics with a colour wipe, countdown dots
